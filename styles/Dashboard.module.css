@@ -1,0 +1,185 @@
+.container {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.header {
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.headerTitle {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.headerDate {
+  color: #6b7280;
+  margin-top: 4px;
+  font-size: 0.875rem;
+}
+
+.refreshButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: #2563eb;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border: none;
+}
+
+.refreshButton:hover {
+  background-color: #1e40af;
+}
+
+.gridCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.cardTitle {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.cardValue {
+  font-size: 1.875rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.cardSubtitle {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.statusGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.statusCard {
+  border-radius: 12px;
+  padding: 16px;
+  background-color: #f3f4f6;
+}
+
+.statusTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.statusLabel {
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.statusCount {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.tableContainer {
+  overflow-x: auto;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  border-bottom: 1px solid #e2e2e2;
+  padding: 12px;
+}
+
+.table td {
+  padding: 12px;
+  font-size: 0.875rem;
+  color: #111827;
+}
+
+.statusBadge {
+  display: inline-flex;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 9999px;
+}
+
+.payTypeBadge {
+  display: inline-flex;
+  padding: 2px 6px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 48px;
+  color: #6b7280;
+}
+
+/* 막대 그래프*/
+.chartSection {
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+  padding: 24px;
+}
+.chartSection h2 {
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.chartCard {
+  flex: 1;
+  min-width: 0;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-top: 20px;
+  width: 350px;
+  border-radius: 12px;
+  height: 350px;
+}
+
+.chartsize {
+  width: 100%;
+  height: 250px;
+  margin: 0 auto;
+}

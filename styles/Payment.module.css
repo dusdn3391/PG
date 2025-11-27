@@ -1,0 +1,254 @@
+.container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.container h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #1a1a1a;
+}
+
+.statusWrapper {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filter_container {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.filter_group {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter_group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155; /* 슬레이트 */
+  margin-bottom: 4px;
+}
+
+.filter_group input,
+.filter_group select {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.filter_group input:focus,
+.filter_group select:focus {
+  outline: none;
+  border-color: #3b82f6; /* 파란색 강조 */
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.filter_btn {
+  padding: 10px 16px;
+  background: #3b82f6; /* 기본 파랑 */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter_btn:hover {
+  background: #2563eb; /* hover 진한 파랑 */
+}
+
+.filter_btn:active {
+  background: #1e40af; /* 더 진한 */
+}
+
+.statusBtn {
+  border: 1px solid #e0e0e0;
+  background: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.2s;
+  margin-top: 20px;
+}
+
+.statusBtn:hover {
+  border-color: #0066cc;
+  color: #0066cc;
+}
+
+.activeBtn {
+  background: linear-gradient(to bottom, #0066cc 0%, #004999 100%);
+  color: #fff;
+  border-color: #004999;
+}
+
+.activeBtn:hover {
+  background: linear-gradient(to bottom, #0052a3 0%, #003d7a 100%);
+  color: #fff;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.table th {
+  background: linear-gradient(to bottom, #0066cc 0%, #004999 100%);
+  color: white;
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 3px solid #0052a3;
+}
+
+.table th:first-child {
+  padding-left: 24px;
+}
+
+.table th:last-child {
+  padding-right: 24px;
+}
+
+.table td {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.table td:first-child {
+  padding-left: 24px;
+  color: #666;
+  font-weight: 500;
+}
+
+.table td:nth-child(2) {
+  font-weight: 600;
+  color: #0066cc;
+}
+
+.table td:last-child {
+  padding-right: 24px;
+  color: #666;
+  font-size: 13px;
+}
+
+.table tbody tr {
+  transition: background-color 0.15s;
+  cursor: pointer;
+}
+
+.table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* 페이지네이션 */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  border: 1px solid #e0e0e0;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.pagination button:hover:not(:disabled) {
+  border-color: #0066cc;
+  color: #0066cc;
+  background: #f8f9fa;
+}
+
+.pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  min-width: 80px;
+  text-align: center;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 16px;
+  }
+
+  .container h1 {
+    font-size: 24px;
+  }
+
+  .statusWrapper {
+    gap: 6px;
+  }
+
+  .statusBtn {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+
+  .table {
+    font-size: 13px;
+  }
+
+  .table th,
+  .table td {
+    padding: 12px 16px;
+  }
+
+  .table th:first-child,
+  .table td:first-child {
+    padding-left: 16px;
+  }
+
+  .table th:last-child,
+  .table td:last-child {
+    padding-right: 16px;
+  }
+
+  /* 모바일에서 날짜 열 숨기기 (선택사항) */
+  .table th:last-child,
+  .table td:last-child {
+    display: none;
+  }
+}
